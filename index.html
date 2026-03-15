@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Total Price</title>
+</head>
+<body>
+
+<h3>Total Price Calculator</h3>
+
+Price 1: <input type="number" id="p1"><br><br>
+Price 2: <input type="number" id="p2"><br><br>
+
+<button onclick="total()">Calculate</button>
+
+<p id="result"></p>
+
+<script>
+function total(){
+let a = Number(document.getElementById("p1").value);
+let b = Number(document.getElementById("p2").value);
+
+let sum = a + b;
+
+document.getElementById("result").innerHTML = "Total Price = " + sum;
+}
+</script>
+
+<input type="number" id="price" placeholder="Enter price">
+<button onclick="discount()">Calculate</button>
+
+<p id="ans"></p>
+
+<script>
+function discount(){
+
+let price = document.getElementById("price").value;
+
+let dis = price * 0.10;
+
+let final = price - dis;
+
+document.getElementById("ans").innerHTML = "Discount Price = " + final;
+
+}
+</script>
+<input type="number" id="bill" placeholder="Enter bill">
+
+<button onclick="tax()">Calculate</button>
+
+<p id="total"></p>
+
+<script>
+function tax(){
+
+let bill = document.getElementById("bill").value;
+
+let tax = bill * 0.18;
+
+let total = Number(bill) + tax;
+
+document.getElementById("total").innerHTML = "Total Bill = " + total;
+
+}
+</script>
+
+</body><h3>BMI Calculator</h3>
+
+Weight (kg): <input type="number" id="w"><br><br>
+Height (m): <input type="number" id="h"><br><br>
+
+<button onclick="bmi()">Calculate</button>
+
+<p id="bmiresult"></p>
+
+<script>
+function bmi(){
+
+let w = document.getElementById("w").value;
+let h = document.getElementById("h").value;
+
+let bmi = w / (h * h);
+
+document.getElementById("bmiresult").innerHTML = "BMI = " + bmi;
+
+}
+</script>
+<input type="number" id="salary" placeholder="Enter salary">
+
+<button onclick="salary()">Calculate</button>
+
+<p id="sal"></p>
+
+<script>
+function salary(){
+
+let s = document.getElementById("salary").value;
+
+let tax = s * 0.10;
+
+let final = s - tax;
+
+document.getElementById("sal").innerHTML = "Salary After Tax = " + final;
+
+}
+</script>
+<input type="number" id="r1">
+<input type="number" id="r2">
+<input type="number" id="r3">
+<input type="number" id="r4">
+<input type="number" id="r5">
+
+<button onclick="avg()">Average</button>
+
+<p id="avg"></p>
+
+<script>
+function avg(){
+
+let a = Number(document.getElementById("r1").value);
+let b = Number(document.getElementById("r2").value);
+let c = Number(document.getElementById("r3").value);
+let d = Number(document.getElementById("r4").value);
+let e = Number(document.getElementById("r5").value);
+
+let avg = (a+b+c+d+e)/5;
+
+document.getElementById("avg").innerHTML = "Average = " + avg;
+
+}
+</script>
+Principal: <input type="number" id="p"><br>
+Rate: <input type="number" id="r"><br>
+Time: <input type="number" id="t"><br>
+
+<button onclick="si()">Calculate</button>
+
+<p id="si"></p>
+
+<script>
+function si(){
+
+let p = document.getElementById("p").value;
+let r = document.getElementById("r").value;
+let t = document.getElementById("t").value;
+
+let si = (p*r*t)/100;
+
+document.getElementById("si").innerHTML = "Simple Interest = " + si;
+
+}
+</script>
+Time Converter
+Balance: <input type="number" id="bal">
+Withdraw: <input type="number" id="with">
+
+<button onclick="remain()">Check</button>
+
+<p id="rem"></p>
+
+<script>
+function remain(){
+
+let b = document.getElementById("bal").value;
+let w = document.getElementById("with").value;
+
+let r = b - w;
+
+document.getElementById("rem").innerHTML = "Remaining Balance = " + r;
+
+}
+</script>
+</html>
